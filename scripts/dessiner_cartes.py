@@ -51,6 +51,11 @@ DEPOTS = [  # (dépôt, description, technologies)
      "Sales and CRM tracking app with JWT sessions, a REST API and a custom design system.",
      "React / Express / Sequelize"),
 ]
+LIENS = [  # (fichier, surtitre, texte) : une carte par lien en bas du README
+    ("link-linkedin", "CONNECT", "LinkedIn"),
+    ("link-email", "WRITE TO ME", "Email"),
+    ("link-repos", "BROWSE", "All repositories"),
+]
 
 # ─────────────────────────────── STYLE ───────────────────────────────
 PAPIER, PAPIER_2, FILET = "#f7f5f9", "#ebe6f0", "#e2dce8"
@@ -311,6 +316,24 @@ def depots():
                     gauche=i * ECART / 3, droite=TIERS - lt - i * ECART / 3)
 
 
+def liens():
+    lt = (L - 2 * ECART) / 3
+    for i, (fichier, surtitre, texte) in enumerate(LIENS):
+        h = 84
+        c = fond(lt, h)
+        c += (f'<text x="26" y="32" font-family="{MONO}" font-size="10.5" letter-spacing="1.6" '
+              f'fill="{GRIS}">{escape(surtitre)}</text>')
+        c += (f'<text class="m" {delai(.1 + i * .1)} x="25" y="63" font-family="{SERIF}" font-size="27" '
+              f'fill="{ENCRE}">{escape(texte)}</text>')
+        # pastille avec une flèche, dessinée en traits pour ne pas dépendre d'un glyphe
+        cx, cy = lt - 42, h / 2
+        c += (f'<g class="p" {delai(.3 + i * .1)}><circle cx="{cx:.1f}" cy="{cy}" r="17" fill="{PRUNE}"/>'
+              f'<path d="M{cx - 6:.1f} {cy + 6} L{cx + 6:.1f} {cy - 6} M{cx - 3:.1f} {cy - 6} H{cx + 6:.1f} V{cy + 3}" '
+              f'fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>')
+        enregistrer(f"{fichier}.svg", lt, h, c, ["serif", "mono"], f"{texte}",
+                    gauche=i * ECART / 3, droite=TIERS - lt - i * ECART / 3)
+
+
 def main():
     with open(os.path.join(RACINE, "data", "profil.json"), encoding="utf-8") as f:
         d = json.load(f)
@@ -320,6 +343,7 @@ def main():
     tuiles(d)
     titre_travaux()
     depots()
+    liens()
 
 
 if __name__ == "__main__":

@@ -7,9 +7,7 @@
 <img src="./cards/activity.svg" width="100%" alt="Contributions per month over the last twelve months, with commits, active days and longest streak" /><br>
 <a href="https://github.com/Wissal-badri?tab=repositories"><img src="./cards/build.svg" width="33.333%" alt="BUILD: public repositories" /></a><img src="./cards/stack.svg" width="33.333%" alt="STACK: 20+ technologies" /><img src="./cards/study.svg" width="33.333%" alt="STUDY: software engineering degree at ESTEM, 2022 to 2027" /><br>
 <a href="https://github.com/Wissal-badri?tab=repositories"><img src="./cards/title-work.svg" width="100%" alt="Selected work" /></a><br>
-<a href="https://github.com/Wissal-badri/Estem_Admission"><img src="./cards/repo-estem-admission.svg" width="33.333%" alt="Estem_Admission" /></a><a href="https://github.com/Wissal-badri/ElvaraAndCo"><img src="./cards/repo-elvaraandco.svg" width="33.333%" alt="ElvaraAndCo" /></a><a href="https://github.com/Wissal-badri/SalesTrack"><img src="./cards/repo-salestrack.svg" width="33.333%" alt="SalesTrack" /></a>
+<a href="https://github.com/Wissal-badri/Estem_Admission"><img src="./cards/repo-estem-admission.svg" width="33.333%" alt="Estem_Admission" /></a><a href="https://github.com/Wissal-badri/ElvaraAndCo"><img src="./cards/repo-elvaraandco.svg" width="33.333%" alt="ElvaraAndCo" /></a><a href="https://github.com/Wissal-badri/SalesTrack"><img src="./cards/repo-salestrack.svg" width="33.333%" alt="SalesTrack" /></a><br>
+<a href="https://linkedin.com/in/wissal-badri"><img src="./cards/link-linkedin.svg" width="33.333%" alt="LinkedIn" /></a><a href="mailto:wissalbadri91@gmail.com"><img src="./cards/link-email.svg" width="33.333%" alt="Email" /></a><a href="https://github.com/Wissal-badri?tab=repositories"><img src="./cards/link-repos.svg" width="33.333%" alt="All repositories" /></a>
 </div>
 
-<p align="center">
-<a href="https://linkedin.com/in/wissal-badri">linkedin</a> &nbsp;/&nbsp; <a href="mailto:wissalbadri91@gmail.com">email</a> &nbsp;/&nbsp; <a href="https://github.com/Wissal-badri?tab=repositories">all repositories</a>
-</p>
