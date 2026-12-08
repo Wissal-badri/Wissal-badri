@@ -1,0 +1,36 @@
+name: Cartes du profil
+
+# Redessine les cartes du README à partir des données GitHub publiques :
+# chaque jour, à chaque push sur main (hors cartes et données) et à la demande.
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  push:
+    branches: [main]
+    paths-ignore: ["cards/**", "data/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  cartes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Lire les données
+        run: python scripts/lire_donnees.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Dessiner les cartes
+        run: python scripts/dessiner_cartes.py
+      - name: Enregistrer les cartes si elles ont changé
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cards data
+          git diff --cached --quiet || { git commit -m "chore: cartes du profil mises à jour [skip ci]" && git push; }
