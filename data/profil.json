@@ -1,15 +1,15 @@
 {
  "user": "Wissal-badri",
- "updated": "2026-12-08",
- "total": 252,
- "active_days": 79,
- "current_streak": 1,
+ "updated": "2026-12-09",
+ "total": 265,
+ "active_days": 80,
+ "current_streak": 2,
  "longest_streak": 6,
  "best_day": {
-  "date": "2025-12-16",
-  "count": 11
+  "date": "2026-12-08",
+  "count": 14
  },
- "commits": 242,
+ "commits": 256,
  "public_repos": 46,
  "months": [
   {
@@ -62,7 +62,7 @@
   },
   {
    "month": "2026-12",
-   "total": 19
+   "total": 32
   }
  ],
  "days": [
@@ -1532,7 +1532,11 @@
   },
   {
    "date": "2026-12-08",
-   "count": 8
+   "count": 14
+  },
+  {
+   "date": "2026-12-09",
+   "count": 7
   }
  ]
 }
